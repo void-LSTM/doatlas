@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+message: "Please cite the technical report and the datasets you used."
+title: "DoAtlas causal network"
+authors:
+  - name: DoAtlas
+contact:
+  - name: CONTACT
+type: dataset
+version: "1"
+repository-code: "https://github.com/void-LSTM/doatlas"
+url: "https://huggingface.co/datasets/DoAtlas/doatlas-literature-network"
+license: CC-BY-4.0
+preferred-citation:
+  type: article
+  title: "DoAtlas-2: A Foundation for Self-Evolving Causal Biomedical Discovery"
+  authors:
+    - family-names: Li
+      given-names: Yulong
+    - family-names: Xia
+      given-names: Rong
+    - family-names: Zhang
+      given-names: Yuxuan
+    - family-names: Chen
+      given-names: Jianxu
+    - family-names: Liu
+      given-names: Xiwei
+    - family-names: Xue
+      given-names: Haochen
+    - family-names: Li
+      given-names: Maosheng
+    - family-names: Liu
+      given-names: Yuhang
+    - family-names: Yuan
+      given-names: Yibo
+    - family-names: Xie
+      given-names: Yutong
+    - family-names: Li
+      given-names: Chong
+    - family-names: Su
+      given-names: Jionglong
+    - family-names: Rossman
+      given-names: Hagai
+    - family-names: Segal
+      given-names: Eran
+    - family-names: Razzak
+      given-names: Imran
+  year: 2026
+  doi: "10.48550/arXiv.2609.35107"
+  url: "https://arxiv.org/abs/2609.35107"
+  identifiers:
+    - type: other
+      value: "arXiv:2609.35107"
+      description: arXiv identifier

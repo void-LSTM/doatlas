@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="429" viewBox="0 0 800 429" role="img" aria-labelledby="title summary">
+  <title id="title">Effect records by study design (v1)</title>
+  <desc id="summary">4,696,704 effect records from 155,850 PubMed IDs</desc>
+  <rect width="800" height="429" fill="#FFFFFF"/>
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, sans-serif" fill="#333333">
+    <text x="22" y="34" font-size="24" font-weight="600">Effect records by study design (v1)</text>
+    <text x="22" y="58" font-size="15">4,696,704 effect records from 155,850 PubMed IDs</text>
+    <text x="22" y="99" font-size="14">Randomized controlled trial</text>
+    <rect x="232" y="85" width="450.00" height="18" fill="#4C78A8"/>
+    <text x="691.00" y="99" font-size="14">2,889,168</text>
+    <text x="22" y="129" font-size="14">Cohort study</text>
+    <rect x="232" y="115" width="194.47" height="18" fill="#4C78A8"/>
+    <text x="435.47" y="129" font-size="14">1,248,563</text>
+    <text x="22" y="159" font-size="14">Mendelian randomization</text>
+    <rect x="232" y="145" width="27.92" height="18" fill="#4C78A8"/>
+    <text x="268.92" y="159" font-size="14">179,256</text>
+    <text x="22" y="189" font-size="14">Cross-sectional study</text>
+    <rect x="232" y="175" width="22.42" height="18" fill="#4C78A8"/>
+    <text x="263.42" y="189" font-size="14">143,973</text>
+    <text x="22" y="219" font-size="14">Registry study</text>
+    <rect x="232" y="205" width="11.02" height="18" fill="#4C78A8"/>
+    <text x="252.02" y="219" font-size="14">70,748</text>
+    <text x="22" y="249" font-size="14">Case–control study</text>
+    <rect x="232" y="235" width="9.23" height="18" fill="#4C78A8"/>
+    <text x="250.23" y="249" font-size="14">59,262</text>
+    <text x="22" y="279" font-size="14">Not stated</text>
+    <rect x="232" y="265" width="6.14" height="18" fill="#4C78A8"/>
+    <text x="247.14" y="279" font-size="14">39,392</text>
+    <text x="22" y="309" font-size="14">Meta-analysis</text>
+    <rect x="232" y="295" width="5.99" height="18" fill="#4C78A8"/>
+    <text x="246.99" y="309" font-size="14">38,472</text>
+    <text x="22" y="339" font-size="14">Single-arm trial</text>
+    <rect x="232" y="325" width="2.58" height="18" fill="#4C78A8"/>
+    <text x="243.58" y="339" font-size="14">16,538</text>
+    <text x="22" y="369" font-size="14">Case series</text>
+    <rect x="232" y="355" width="1.40" height="18" fill="#4C78A8"/>
+    <text x="242.40" y="369" font-size="14">8,980</text>
+    <text x="22" y="399" font-size="14">Descriptive study</text>
+    <rect x="232" y="385" width="0.37" height="18" fill="#4C78A8"/>
+    <text x="241.37" y="399" font-size="14">2,352</text>
+  </g>
+</svg>

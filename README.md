@@ -41,13 +41,13 @@
 
 <!-- generated:discovery-of-the-day -->
 > [!TIP]
-> **🧬 Day 42 · Lipids, glucose and liver**
+> **🧬 Day 43 · Plasma proteomics**
 >
-> ### [Three serum lipids show opposite patterns across glucose swings and liver fat](discoveries/lipids-glucose-excursions-and-liver-fat.md)
+> ### [The BAFF–TACI correlation changes sign after plasma assay normalization](discoveries/baff-taci-plasma-normalization.md)
 >
-> DoAtlas found that higher serum PS 36:0 and GlcCer d18:1/C22:0 were each associated with larger glucose excursions and higher liver ultrasound attenuation. CE 22:6 showed the opposite pattern for both measures.
+> In the same 500 HELIOS plasma samples, DoAtlas found that the rank correlation between BAFF and TACI assay signals changed from +0.47 before ANML normalization to −0.21 afterward. Accounting for the shared scaling factor gave estimates of −0.15 and −0.16.
 >
-> **4 positive and 2 negative associations** · [See all daily discoveries →](discoveries/README.md)
+> **Rank correlation from +0.47 to −0.21** · [See all daily discoveries →](discoveries/README.md)
 <!-- /generated:discovery-of-the-day -->
 
 ## 📖 Introduction
@@ -138,6 +138,7 @@ All results are adjusted associations in observational data. Time-ordered design
 <!-- generated:daily-list -->
 | Day | Discovery | Axis | Key result |
 | --- | --- | --- | --- |
+| **Day 43** | [The BAFF–TACI correlation changes sign after plasma assay normalization](discoveries/baff-taci-plasma-normalization.md) | Plasma proteomics | Rank correlation from +0.47 to −0.21 |
 | **Day 42** | [Three serum lipids show opposite patterns across glucose swings and liver fat](discoveries/lipids-glucose-excursions-and-liver-fat.md) | Lipids, glucose and liver | 4 positive and 2 negative associations |
 | **Day 41** | [More android and visceral fat goes with slightly greater CGM glucose variability (MODD, SD)](discoveries/more-android-and-visceral-fat-goes-with-slightly-greater-cgm.md) | Glucose regulation | partial r 0.06548 (q = 0.00155) |
 | **Day 40** | [Users of antihypertensives, fibrates and urate-lowering drugs have slightly more liver fat on ultrasound; supplement users slightly less](discoveries/users-of-antihypertensives-fibrates-and-urate-lowering-drugs.md) | Metabolic–liver axis | partial r 0.05135 (q = 3.8e-4) |
@@ -150,7 +151,7 @@ All results are adjusted associations in observational data. Time-ordered design
 | **Day 33** | [Higher serum TG 51:3 goes with a slightly higher red blood cell count](discoveries/higher-serum-tg-51-3-goes-with-a-slightly-higher-red-blood.md) | Blood and inflammation | partial r 0.1492 (q = 4.817e-8) |
 | **Day 32** | [Larger VLDL and shifts in HDL and LDL lipid composition go with more liver fat on ultrasound](discoveries/larger-vldl-and-shifts-in-hdl-and-ldl-lipid-composition-go.md) | Metabolic–liver axis | partial r 0.2545 (q = 5.499e-15) |
 
-[See all 15 daily discoveries →](discoveries/README.md)
+[See all 16 daily discoveries →](discoveries/README.md)
 
 26 further significant findings reproduce established biology; see [known biology recovered](discoveries/README.md#known-biology-recovered); 3 disagree with or run opposite to published studies; see [daily discoveries](discoveries/README.md).
 <!-- /generated:daily-list -->

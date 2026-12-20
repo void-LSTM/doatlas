@@ -41,13 +41,13 @@
 
 <!-- generated:discovery-of-the-day -->
 > [!TIP]
-> **🧬 第 41 天 · 血糖调控**
+> **🧬 第 42 天 · 脂质、血糖与肝脏**
 >
-> ### [腹型区域和内脏脂肪较多者 CGM 血糖变异性（MODD、SD）略大](discoveries/more-android-and-visceral-fat-goes-with-slightly-greater-cgm_zh.md)
+> ### [三种血清脂质与血糖波动、肝脂肪呈现两种相反的关联模式](discoveries/lipids-glucose-excursions-and-liver-fat_zh.md)
 >
-> 在人类表型项目（Human Phenotype Project）成人中，DXA 测得的腹型区域（android）脂肪量较多者，连续血糖监测的日间血糖差值均值（MODD）略大；内脏脂肪面积较大者，葡萄糖标准差略高；效应很小，且相关的体型问题结果不一致。
+> DoAtlas 发现，血清 PS 36:0 和 GlcCer d18:1/C22:0 水平越高，平均血糖波动幅度和肝脏超声衰减系数往往越高。CE 22:6 则与这两项指标均呈负相关。
 >
-> **关键结果：**偏相关系数 0.06548（q = 0.00155） · [查看全部每日发现 →](discoveries/README_zh.md)
+> **4 对正相关，2 对负相关** · [查看全部每日发现 →](discoveries/README_zh.md)
 <!-- /generated:discovery-of-the-day -->
 
 ## 📖 简介
@@ -138,6 +138,7 @@ DoAtlas 的数据覆盖 **44** 个国家和地区，累计分析人数 **960,674
 <!-- generated:daily-list -->
 | 日期 | 发现 | 医学轴 | 关键结果 |
 | --- | --- | --- | --- |
+| **第 42 天** | [三种血清脂质与血糖波动、肝脂肪呈现两种相反的关联模式](discoveries/lipids-glucose-excursions-and-liver-fat_zh.md) | 脂质、血糖与肝脏 | 4 对正相关，2 对负相关 |
 | **第 41 天** | [腹型区域和内脏脂肪较多者 CGM 血糖变异性（MODD、SD）略大](discoveries/more-android-and-visceral-fat-goes-with-slightly-greater-cgm_zh.md) | 血糖调控 | 偏相关系数 0.06548（q = 0.00155） |
 | **第 40 天** | [降压药、贝特类药物和降尿酸药使用者超声肝脏脂肪略多，补充剂使用者略少](discoveries/users-of-antihypertensives-fibrates-and-urate-lowering-drugs_zh.md) | 代谢–肝脏轴 | 偏相关系数 0.05135（q = 3.8e-4） |
 | **第 39 天** | [血清磷脂酰丝氨酸 44:7 和 39:1 较高者 BMI 较低，主要见于脂质与 BMI 测量时间接近时](discoveries/higher-serum-phosphatidylserine-44-7-and-39-1-go-with-lower_zh.md) | 体成分、骨骼与肌肉 | 偏相关系数 -0.1116（q = 2.236e-6） |
@@ -149,7 +150,7 @@ DoAtlas 的数据覆盖 **44** 个国家和地区，累计分析人数 **960,674
 | **第 33 天** | [血清 TG 51:3 较高者红细胞计数略高](discoveries/higher-serum-tg-51-3-goes-with-a-slightly-higher-red-blood_zh.md) | 血液与炎症 | 偏相关系数 0.1492（q = 4.817e-8） |
 | **第 32 天** | [VLDL 颗粒较大及 HDL、LDL 脂质组成改变与超声所示肝脏脂肪较多相关](discoveries/larger-vldl-and-shifts-in-hdl-and-ldl-lipid-composition-go_zh.md) | 代谢–肝脏轴 | 偏相关系数 0.2545（q = 5.499e-15） |
 
-[查看全部 14 个每日发现 →](discoveries/README_zh.md)
+[查看全部 15 个每日发现 →](discoveries/README_zh.md)
 
 另有 26 个显著发现重现了已确立的生物学，见[已知生物学的重现](discoveries/README_zh.md#known-biology-recovered)；3 个与已发表研究方向不一致或相反，见[每日发现](discoveries/README_zh.md)。
 <!-- /generated:daily-list -->

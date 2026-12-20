@@ -41,13 +41,13 @@
 
 <!-- generated:discovery-of-the-day -->
 > [!TIP]
-> **🧬 Day 41 · Glucose regulation**
+> **🧬 Day 42 · Lipids, glucose and liver**
 >
-> ### [More android and visceral fat goes with slightly greater CGM glucose variability (MODD, SD)](discoveries/more-android-and-visceral-fat-goes-with-slightly-greater-cgm.md)
+> ### [Three serum lipids show opposite patterns across glucose swings and liver fat](discoveries/lipids-glucose-excursions-and-liver-fat.md)
 >
-> In Human Phenotype Project adults, more android fat mass on DXA went with slightly larger day-to-day glucose differences (MODD), and a larger visceral fat area with a slightly higher glucose standard deviation, on continuous glucose monitoring; the effects were small, and related body-size questions gave inconsistent results.
+> DoAtlas found that higher serum PS 36:0 and GlcCer d18:1/C22:0 were each associated with larger glucose excursions and higher liver ultrasound attenuation. CE 22:6 showed the opposite pattern for both measures.
 >
-> **Key result:** partial r 0.06548 (q = 0.00155) · [See all daily discoveries →](discoveries/README.md)
+> **4 positive and 2 negative associations** · [See all daily discoveries →](discoveries/README.md)
 <!-- /generated:discovery-of-the-day -->
 
 ## 📖 Introduction
@@ -138,6 +138,7 @@ All results are adjusted associations in observational data. Time-ordered design
 <!-- generated:daily-list -->
 | Day | Discovery | Axis | Key result |
 | --- | --- | --- | --- |
+| **Day 42** | [Three serum lipids show opposite patterns across glucose swings and liver fat](discoveries/lipids-glucose-excursions-and-liver-fat.md) | Lipids, glucose and liver | 4 positive and 2 negative associations |
 | **Day 41** | [More android and visceral fat goes with slightly greater CGM glucose variability (MODD, SD)](discoveries/more-android-and-visceral-fat-goes-with-slightly-greater-cgm.md) | Glucose regulation | partial r 0.06548 (q = 0.00155) |
 | **Day 40** | [Users of antihypertensives, fibrates and urate-lowering drugs have slightly more liver fat on ultrasound; supplement users slightly less](discoveries/users-of-antihypertensives-fibrates-and-urate-lowering-drugs.md) | Metabolic–liver axis | partial r 0.05135 (q = 3.8e-4) |
 | **Day 39** | [Higher serum phosphatidylserine 44:7 and 39:1 go with lower BMI, mainly when measured close in time](discoveries/higher-serum-phosphatidylserine-44-7-and-39-1-go-with-lower.md) | Body composition, bone and muscle | partial r -0.1116 (q = 2.236e-6) |
@@ -149,7 +150,7 @@ All results are adjusted associations in observational data. Time-ordered design
 | **Day 33** | [Higher serum TG 51:3 goes with a slightly higher red blood cell count](discoveries/higher-serum-tg-51-3-goes-with-a-slightly-higher-red-blood.md) | Blood and inflammation | partial r 0.1492 (q = 4.817e-8) |
 | **Day 32** | [Larger VLDL and shifts in HDL and LDL lipid composition go with more liver fat on ultrasound](discoveries/larger-vldl-and-shifts-in-hdl-and-ldl-lipid-composition-go.md) | Metabolic–liver axis | partial r 0.2545 (q = 5.499e-15) |
 
-[See all 14 daily discoveries →](discoveries/README.md)
+[See all 15 daily discoveries →](discoveries/README.md)
 
 26 further significant findings reproduce established biology; see [known biology recovered](discoveries/README.md#known-biology-recovered); 3 disagree with or run opposite to published studies; see [daily discoveries](discoveries/README.md).
 <!-- /generated:daily-list -->

@@ -2,10 +2,11 @@
 
 [English](README.md)
 
-每天发布一项来自 HPP 队列结果的发现。 所有结果均为观察性数据中的校正关联。时序设计能增强证据，但不能证明因果关系。
+这里汇集了来自 HPP 队列的研究发现。所有结果均为观察性数据中的校正关联。时序设计能增强证据，但不能证明因果关系。
 
 | 日期 | 发现 | 医学轴 | 关键结果 |
 | --- | --- | --- | --- |
+| 第 42 天 | [三种血清脂质与血糖波动、肝脂肪呈现两种相反的关联模式](lipids-glucose-excursions-and-liver-fat_zh.md)<br/>DoAtlas 发现，血清 PS 36:0 和 GlcCer d18:1/C22:0 水平越高，平均血糖波动幅度和肝脏超声衰减系数往往越高。CE 22:6 则与这两项指标均呈负相关。 | 脂质、血糖与肝脏 | 4 对正相关，2 对负相关 |
 | 第 41 天 | [腹型区域和内脏脂肪较多者 CGM 血糖变异性（MODD、SD）略大](more-android-and-visceral-fat-goes-with-slightly-greater-cgm_zh.md)<br/>在人类表型项目（Human Phenotype Project）成人中，DXA 测得的腹型区域（android）脂肪量较多者，连续血糖监测的日间血糖差值均值（MODD）略大；内脏脂肪面积较大者，葡萄糖标准差略高；效应很小，且相关的体型问题结果不一致。 | 血糖调控 | 偏相关系数 0.06548（q = 0.00155） |
 | 第 40 天 | [降压药、贝特类药物和降尿酸药使用者超声肝脏脂肪略多，补充剂使用者略少](users-of-antihypertensives-fibrates-and-urate-lowering-drugs_zh.md)<br/>在人类表型项目（Human Phenotype Project）成人中，使用降压药（包括 β 受体阻滞剂）、贝特类药物或降尿酸药者肝脏超声衰减系数（肝脏脂肪标志物）略高，有补充剂记录者略低；药物相关的关联很可能反映的是这些药物所治疗的疾病。 | 代谢–肝脏轴 | 偏相关系数 0.05135（q = 3.8e-4） |
 | 第 39 天 | [血清磷脂酰丝氨酸 44:7 和 39:1 较高者 BMI 较低，主要见于脂质与 BMI 测量时间接近时](higher-serum-phosphatidylserine-44-7-and-39-1-go-with-lower_zh.md)<br/>在人类表型项目（Human Phenotype Project）成人中，血清磷脂酰丝氨酸 44:7 和 39:1 较高者的 BMI 略低，主要见于脂质与 BMI 测量时间接近时；主要校正的时间有序分析未见关联。 | 体成分、骨骼与肌肉 | 偏相关系数 -0.1116（q = 2.236e-6） |

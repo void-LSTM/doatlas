@@ -2,10 +2,11 @@
 
 [中文](README_zh.md)
 
-One discovery from the HPP cohort results is published each day. All results are adjusted associations in observational data. Time-ordered designs strengthen the evidence but do not prove causation.
+This collection highlights findings from the Human Phenotype Project (HPP). All results are adjusted associations in observational data. Time-ordered designs strengthen the evidence but do not prove causation.
 
 | Day | Discovery | Axis | Key result |
 | --- | --- | --- | --- |
+| Day 42 | [Three serum lipids show opposite patterns across glucose swings and liver fat](lipids-glucose-excursions-and-liver-fat.md)<br/>DoAtlas found that higher serum PS 36:0 and GlcCer d18:1/C22:0 were each associated with larger glucose excursions and higher liver ultrasound attenuation. CE 22:6 showed the opposite pattern for both measures. | Lipids, glucose and liver | 4 positive and 2 negative associations |
 | Day 41 | [More android and visceral fat goes with slightly greater CGM glucose variability (MODD, SD)](more-android-and-visceral-fat-goes-with-slightly-greater-cgm.md)<br/>In Human Phenotype Project adults, more android fat mass on DXA went with slightly larger day-to-day glucose differences (MODD), and a larger visceral fat area with a slightly higher glucose standard deviation, on continuous glucose monitoring; the effects were small, and related body-size questions gave inconsistent results. | Glucose regulation | partial r 0.06548 (q = 0.00155) |
 | Day 40 | [Users of antihypertensives, fibrates and urate-lowering drugs have slightly more liver fat on ultrasound; supplement users slightly less](users-of-antihypertensives-fibrates-and-urate-lowering-drugs.md)<br/>In Human Phenotype Project adults, use of antihypertensives (including beta-blockers), fibrates or urate-lowering drugs went with a slightly higher liver ultrasound attenuation coefficient, a marker of liver fat, and a recorded supplement with a slightly lower one; the drug associations most likely mark the conditions these drugs treat. | Metabolic–liver axis | partial r 0.05135 (q = 3.8e-4) |
 | Day 39 | [Higher serum phosphatidylserine 44:7 and 39:1 go with lower BMI, mainly when measured close in time](higher-serum-phosphatidylserine-44-7-and-39-1-go-with-lower.md)<br/>In Human Phenotype Project adults, higher serum phosphatidylserine 44:7 and 39:1 went with modestly lower BMI, mainly when lipids and BMI were measured close in time; the main adjusted time-ordered analyses were null. | Body composition, bone and muscle | partial r -0.1116 (q = 2.236e-6) |

@@ -141,6 +141,7 @@ DoAtlas 的数据覆盖 **44** 个国家和地区，累计分析人数 **960,674
 | --- | --- | --- | --- |
 | **第 45 天** | [结直肠癌 ASCL2 候选调控网络中，E2F1 与 E2F3 呈相反响应](discoveries/ascl2-e2f1-e2f3-colorectal-cancer_zh.md) | 结直肠癌 | E2F1 ↓ 45%–53% · E2F3 ↑ 22%–39% |
 | **第 44 天** | [DoAtlas 识别出结直肠癌间质中的 TMEM200B 四基因共表达模块](discoveries/tmem200b-colorectal-stroma_zh.md) | 肿瘤间质 | 5 组肿瘤组织数据 · 3 组单细胞数据 |
+| **第 43 天** | [DoAtlas 识别出乳腺癌中与 MKL1 活性相关的三基因模块](discoveries/mkl1-adirf-emp2-gamt-breast-cancer_zh.md) | 乳腺癌 | RNA ↓ 52%–70% · 核糖体足迹 ↓ 62%–88% |
 | **第 42 天** | [三种血清脂质与血糖波动、肝脂肪呈现两种相反的关联模式](discoveries/lipids-glucose-excursions-and-liver-fat_zh.md) | 脂质、血糖与肝脏 | 4 对正相关，2 对负相关 |
 | **第 41 天** | [腹型区域和内脏脂肪较多者 CGM 血糖变异性（MODD、SD）略大](discoveries/more-android-and-visceral-fat-goes-with-slightly-greater-cgm_zh.md) | 血糖调控 | 偏相关系数 0.06548（q = 0.00155） |
 | **第 40 天** | [降压药、贝特类药物和降尿酸药使用者超声肝脏脂肪略多，补充剂使用者略少](discoveries/users-of-antihypertensives-fibrates-and-urate-lowering-drugs_zh.md) | 代谢–肝脏轴 | 偏相关系数 0.05135（q = 3.8e-4） |
@@ -153,7 +154,7 @@ DoAtlas 的数据覆盖 **44** 个国家和地区，累计分析人数 **960,674
 | **第 33 天** | [血清 TG 51:3 较高者红细胞计数略高](discoveries/higher-serum-tg-51-3-goes-with-a-slightly-higher-red-blood_zh.md) | 血液与炎症 | 偏相关系数 0.1492（q = 4.817e-8） |
 | **第 32 天** | [VLDL 颗粒较大及 HDL、LDL 脂质组成改变与超声所示肝脏脂肪较多相关](discoveries/larger-vldl-and-shifts-in-hdl-and-ldl-lipid-composition-go_zh.md) | 代谢–肝脏轴 | 偏相关系数 0.2545（q = 5.499e-15） |
 
-[查看全部 17 个每日发现 →](discoveries/README_zh.md)
+[查看全部 18 个每日发现 →](discoveries/README_zh.md)
 
 另有 26 个显著发现重现了已确立的生物学，见[已知生物学的重现](discoveries/README_zh.md#known-biology-recovered)；3 个与已发表研究方向不一致或相反，见[每日发现](discoveries/README_zh.md)。
 <!-- /generated:daily-list -->

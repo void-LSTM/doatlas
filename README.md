@@ -141,6 +141,7 @@ All results are adjusted associations in observational data. Time-ordered design
 | --- | --- | --- | --- |
 | **Day 45** | [E2F1 and E2F3 respond in opposite directions in a candidate ASCL2 regulatory network in colorectal cancer](discoveries/ascl2-e2f1-e2f3-colorectal-cancer.md) | Colorectal cancer | E2F1 ↓ 45–53% · E2F3 ↑ 22–39% |
 | **Day 44** | [DoAtlas identifies a four-gene TMEM200B co-expression module in colorectal cancer stroma](discoveries/tmem200b-colorectal-stroma.md) | Tumour stroma | 5 tumour datasets · 3 single-cell datasets |
+| **Day 43** | [DoAtlas identifies a three-gene module associated with MKL1 activity in breast cancer](discoveries/mkl1-adirf-emp2-gamt-breast-cancer.md) | Breast cancer | RNA ↓ 52–70% · Ribosome footprints ↓ 62–88% |
 | **Day 42** | [Three serum lipids show opposite patterns across glucose swings and liver fat](discoveries/lipids-glucose-excursions-and-liver-fat.md) | Lipids, glucose and liver | 4 positive and 2 negative associations |
 | **Day 41** | [More android and visceral fat goes with slightly greater CGM glucose variability (MODD, SD)](discoveries/more-android-and-visceral-fat-goes-with-slightly-greater-cgm.md) | Glucose regulation | partial r 0.06548 (q = 0.00155) |
 | **Day 40** | [Users of antihypertensives, fibrates and urate-lowering drugs have slightly more liver fat on ultrasound; supplement users slightly less](discoveries/users-of-antihypertensives-fibrates-and-urate-lowering-drugs.md) | Metabolic–liver axis | partial r 0.05135 (q = 3.8e-4) |
@@ -153,7 +154,7 @@ All results are adjusted associations in observational data. Time-ordered design
 | **Day 33** | [Higher serum TG 51:3 goes with a slightly higher red blood cell count](discoveries/higher-serum-tg-51-3-goes-with-a-slightly-higher-red-blood.md) | Blood and inflammation | partial r 0.1492 (q = 4.817e-8) |
 | **Day 32** | [Larger VLDL and shifts in HDL and LDL lipid composition go with more liver fat on ultrasound](discoveries/larger-vldl-and-shifts-in-hdl-and-ldl-lipid-composition-go.md) | Metabolic–liver axis | partial r 0.2545 (q = 5.499e-15) |
 
-[See all 17 daily discoveries →](discoveries/README.md)
+[See all 18 daily discoveries →](discoveries/README.md)
 
 26 further significant findings reproduce established biology; see [known biology recovered](discoveries/README.md#known-biology-recovered); 3 disagree with or run opposite to published studies; see [daily discoveries](discoveries/README.md).
 <!-- /generated:daily-list -->

@@ -2,6 +2,15 @@
 
 [中文](README_zh.md)
 
+## Colorectal cancer
+
+| Day | Discovery | Axis | Key result |
+| --- | --- | --- | --- |
+| Day 45 | [E2F1 and E2F3 respond in opposite directions in a candidate ASCL2 regulatory network in colorectal cancer](ascl2-e2f1-e2f3-colorectal-cancer.md)<br/>DoAtlas found positive pairwise correlations among ASCL2, E2F1 and ANKRD16 expression in five colorectal tumour datasets. Two perturbations of the ASCL2–WiNTRLINC1 feedback loop in the human colon cancer cell line LS174T showed the same split response. Compared with their respective controls, E2F1 RNA levels fell by 45–53%, while those of its family member E2F3 rose by 22–39%. | Colorectal cancer | E2F1 ↓ 45–53% · E2F3 ↑ 22–39% |
+| Day 44 | [DoAtlas identifies a four-gene TMEM200B co-expression module in colorectal cancer stroma](tmem200b-colorectal-stroma.md)<br/>All six pairwise correlations among TMEM200B, PTGER3, RSPO3 and GREM2 were positive in five colorectal tumour datasets. In three single-cell datasets, all four genes showed higher aggregate expression in tumour-associated fibroblasts than in epithelial cells. These findings suggest that stromal cell composition may help explain the pattern. | Tumour stroma | 5 tumour datasets · 3 single-cell datasets |
+
+## Human Phenotype Project
+
 This collection highlights findings from the Human Phenotype Project (HPP). All results are adjusted associations in observational data. Time-ordered designs strengthen the evidence but do not prove causation.
 
 | Day | Discovery | Axis | Key result |

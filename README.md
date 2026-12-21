@@ -30,6 +30,7 @@
 ## 📰 Project Updates
 
 <!-- generated:news -->
+- **News** · `2026/12/21` · **[E2F1 and E2F3 respond in opposite directions in a candidate ASCL2 regulatory network in colorectal cancer](discoveries/ascl2-e2f1-e2f3-colorectal-cancer.md)**  <br/>DoAtlas found positive pairwise correlations among ASCL2, E2F1 and ANKRD16 expression in five colorectal tumour datasets. Two perturbations of the ASCL2–WiNTRLINC1 feedback loop in the human colon cancer cell line LS174T showed the same split response. Compared with their respective controls, E2F1 RNA levels fell by 45–53%, while those of its family member E2F3 rose by 22–39%.
 - 🔥 **News**: `2026/12/07`: We release DoAtlas v1: the literature-derived base causal network, and a first set of medical discoveries from its iterations in the Human Phenotype Project (HPP), with daily discoveries, results by medical axis, and data gaps with next studies.
 - **News**: `2026/12/07`: New module: targeted mining. DoAtlas now begins mining regulatory networks and long mediation pathways.
 - **News**: `2026/12/06`: Network update: cohort tests updated 1,840 nodes, 2,489 relations and 147 pathways; 843 relations gained significant support and 472 tested null; [41 questions inconsistent with existing results](docs/inconsistent.md) will be followed up and their data gaps identified.
@@ -41,13 +42,13 @@
 
 <!-- generated:discovery-of-the-day -->
 > [!TIP]
-> **🧬 Day 42 · Lipids, glucose and liver**
+> **🧬 Day 45 · Colorectal cancer**
 >
-> ### [Three serum lipids show opposite patterns across glucose swings and liver fat](discoveries/lipids-glucose-excursions-and-liver-fat.md)
+> ### [E2F1 and E2F3 respond in opposite directions in a candidate ASCL2 regulatory network in colorectal cancer](discoveries/ascl2-e2f1-e2f3-colorectal-cancer.md)
 >
-> DoAtlas found that higher serum PS 36:0 and GlcCer d18:1/C22:0 were each associated with larger glucose excursions and higher liver ultrasound attenuation. CE 22:6 showed the opposite pattern for both measures.
+> DoAtlas found positive pairwise correlations among ASCL2, E2F1 and ANKRD16 expression in five colorectal tumour datasets. Two perturbations of the ASCL2–WiNTRLINC1 feedback loop in the human colon cancer cell line LS174T showed the same split response. Compared with their respective controls, E2F1 RNA levels fell by 45–53%, while those of its family member E2F3 rose by 22–39%.
 >
-> **4 positive and 2 negative associations** · [See all daily discoveries →](discoveries/README.md)
+> **E2F1 ↓ 45–53% · E2F3 ↑ 22–39%** · [See all daily discoveries →](discoveries/README.md)
 <!-- /generated:discovery-of-the-day -->
 
 ## 📖 Introduction
@@ -138,6 +139,8 @@ All results are adjusted associations in observational data. Time-ordered design
 <!-- generated:daily-list -->
 | Day | Discovery | Axis | Key result |
 | --- | --- | --- | --- |
+| **Day 45** | [E2F1 and E2F3 respond in opposite directions in a candidate ASCL2 regulatory network in colorectal cancer](discoveries/ascl2-e2f1-e2f3-colorectal-cancer.md) | Colorectal cancer | E2F1 ↓ 45–53% · E2F3 ↑ 22–39% |
+| **Day 44** | [DoAtlas identifies a four-gene TMEM200B co-expression module in colorectal cancer stroma](discoveries/tmem200b-colorectal-stroma.md) | Tumour stroma | 5 tumour datasets · 3 single-cell datasets |
 | **Day 42** | [Three serum lipids show opposite patterns across glucose swings and liver fat](discoveries/lipids-glucose-excursions-and-liver-fat.md) | Lipids, glucose and liver | 4 positive and 2 negative associations |
 | **Day 41** | [More android and visceral fat goes with slightly greater CGM glucose variability (MODD, SD)](discoveries/more-android-and-visceral-fat-goes-with-slightly-greater-cgm.md) | Glucose regulation | partial r 0.06548 (q = 0.00155) |
 | **Day 40** | [Users of antihypertensives, fibrates and urate-lowering drugs have slightly more liver fat on ultrasound; supplement users slightly less](discoveries/users-of-antihypertensives-fibrates-and-urate-lowering-drugs.md) | Metabolic–liver axis | partial r 0.05135 (q = 3.8e-4) |
@@ -150,7 +153,7 @@ All results are adjusted associations in observational data. Time-ordered design
 | **Day 33** | [Higher serum TG 51:3 goes with a slightly higher red blood cell count](discoveries/higher-serum-tg-51-3-goes-with-a-slightly-higher-red-blood.md) | Blood and inflammation | partial r 0.1492 (q = 4.817e-8) |
 | **Day 32** | [Larger VLDL and shifts in HDL and LDL lipid composition go with more liver fat on ultrasound](discoveries/larger-vldl-and-shifts-in-hdl-and-ldl-lipid-composition-go.md) | Metabolic–liver axis | partial r 0.2545 (q = 5.499e-15) |
 
-[See all 15 daily discoveries →](discoveries/README.md)
+[See all 17 daily discoveries →](discoveries/README.md)
 
 26 further significant findings reproduce established biology; see [known biology recovered](discoveries/README.md#known-biology-recovered); 3 disagree with or run opposite to published studies; see [daily discoveries](discoveries/README.md).
 <!-- /generated:daily-list -->

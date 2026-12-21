@@ -2,11 +2,10 @@
 
 [中文](README_zh.md)
 
-Day 43 compares two stages of plasma assay processing in HELIOS. Days 28–42 describe observational associations in the Human Phenotype Project (HPP). Time ordering alone cannot establish causation.
+This collection highlights findings from the Human Phenotype Project (HPP). All results are adjusted associations in observational data. Time-ordered designs strengthen the evidence but do not prove causation.
 
 | Day | Discovery | Axis | Key result |
 | --- | --- | --- | --- |
-| Day 43 | [The BAFF–TACI correlation changes sign after plasma assay normalization](baff-taci-plasma-normalization.md)<br/>In the same 500 HELIOS plasma samples, DoAtlas found that the rank correlation between BAFF and TACI assay signals changed from +0.47 before ANML normalization to −0.21 afterward. Accounting for the shared scaling factor gave estimates of −0.15 and −0.16. | Plasma proteomics | Rank correlation from +0.47 to −0.21 |
 | Day 42 | [Three serum lipids show opposite patterns across glucose swings and liver fat](lipids-glucose-excursions-and-liver-fat.md)<br/>DoAtlas found that higher serum PS 36:0 and GlcCer d18:1/C22:0 were each associated with larger glucose excursions and higher liver ultrasound attenuation. CE 22:6 showed the opposite pattern for both measures. | Lipids, glucose and liver | 4 positive and 2 negative associations |
 | Day 41 | [More android and visceral fat goes with slightly greater CGM glucose variability (MODD, SD)](more-android-and-visceral-fat-goes-with-slightly-greater-cgm.md)<br/>In Human Phenotype Project adults, more android fat mass on DXA went with slightly larger day-to-day glucose differences (MODD), and a larger visceral fat area with a slightly higher glucose standard deviation, on continuous glucose monitoring; the effects were small, and related body-size questions gave inconsistent results. | Glucose regulation | partial r 0.06548 (q = 0.00155) |
 | Day 40 | [Users of antihypertensives, fibrates and urate-lowering drugs have slightly more liver fat on ultrasound; supplement users slightly less](users-of-antihypertensives-fibrates-and-urate-lowering-drugs.md)<br/>In Human Phenotype Project adults, use of antihypertensives (including beta-blockers), fibrates or urate-lowering drugs went with a slightly higher liver ultrasound attenuation coefficient, a marker of liver fat, and a recorded supplement with a slightly lower one; the drug associations most likely mark the conditions these drugs treat. | Metabolic–liver axis | partial r 0.05135 (q = 3.8e-4) |

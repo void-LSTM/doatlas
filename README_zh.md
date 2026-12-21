@@ -30,7 +30,7 @@
 ## 📰 项目更新
 
 <!-- generated:news -->
-- **News** · `2026/12/21` · **[结直肠癌 ASCL2 候选调控网络中，E2F1 与 E2F3 呈相反响应](discoveries/ascl2-e2f1-e2f3-colorectal-cancer_zh.md)**  <br/>DoAtlas 在五组结直肠癌组织数据中发现，ASCL2、E2F1 和 ANKRD16 的表达两两呈正相关。在人结肠癌细胞系 LS174T 中，针对 ASCL2–WiNTRLINC1 反馈环的两组干预呈现相同的分化模式。与各自的对照相比，E2F1 的 RNA 水平下降了 45%–53%，同一家族的 E2F3 则上升了 22%–39%。
+- **News** · `2026/12/21` · **[DoAtlas 识别出结直肠癌中的 ASCL2–E2F 候选调控网络](discoveries/ascl2-e2f1-e2f3-colorectal-cancer_zh.md)**  <br/>DoAtlas 在五组结直肠癌组织数据中发现，ASCL2、E2F1 和 ANKRD16 的表达两两呈正相关。在人结肠癌细胞系 LS174T 中，两组针对 ASCL2–WiNTRLINC1 反馈环的干预均伴随 E2F1 的 RNA 水平下降 45%–53%，E2F3 则上升 22%–39%。
 - 🔥 **News**：`2026/12/07`：DoAtlas v1 发布：公开文献来源的基础因果网络，以及在 Human Phenotype Project（HPP）中迭代发现的部分医学结果；同时提供每日发现、按医学轴整理的结果，以及数据缺口与后续研究。
 - **News**：`2026/12/07`：新模块：开启定向挖掘。现在开始挖掘调控网络和长链中介通路。
 - **News**：`2026/12/06`：网络更新：队列检验更新了 1,840 个节点、2,489 条关系和 147 条通路；其中 843 条关系得到显著支持，472 条检验为阴性；发现 [41 个与已有结果不一致的问题](docs/inconsistent_zh.md)，将进一步展开分析并识别数据缺口。

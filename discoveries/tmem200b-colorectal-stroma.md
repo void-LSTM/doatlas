@@ -6,6 +6,10 @@
 
 All six pairwise correlations among TMEM200B, PTGER3, RSPO3 and GREM2 were positive in five colorectal tumour datasets. In three single-cell datasets, all four genes showed higher aggregate expression in tumour-associated fibroblasts than in epithelial cells. These findings suggest that stromal cell composition may help explain the pattern.
 
+## Clinical impact
+
+A stronger four-gene signal in a colorectal cancer biopsy may reflect a higher proportion of fibroblasts. Estimating stromal content on pathology slides would help test whether the signal adds information about recurrence risk beyond tissue composition.
+
 **Tumour tissue datasets**
 
 [GSE14333](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE14333) · [GSE39582](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE39582) · [GSE87211](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE87211) · [GSE17536](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE17536) · [GSE33113](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE33113)
